@@ -1,0 +1,43 @@
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  width: 420px;
+}
+
+.card-title {
+  font-family: "Inter", sans-serif;
+  color: #1a1a2e;
+}
+
+.card-header {
+  font-family: "Special Gothic Expanded One", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+}
+
+.card-footer {
+  font-family: "Inter", sans-serif;
+  color: #1a1a2e;
+}
+
+.space {
+  margin: 1px;
+}
+
+.special-gothic-expanded-one-regular {
+  font-family: "Special Gothic Expanded One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.inter-<uniquifier > {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
